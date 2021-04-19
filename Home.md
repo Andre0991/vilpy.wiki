@@ -35,3 +35,7 @@ That said, you can bind to it some key of your preference:
 ``` emacs-lisp
 (vilpy-define-key vilpy-mode-map "m" 'vilpy-right)
 ```
+
+# migrating from `lispy`
+### `lispy-occur`
+This command has been removed from `vilpy` because it's easily replicated by simply narrowing the desired form and using `swiper` (or whatever occur variant you use).
